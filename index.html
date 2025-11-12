@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Life Soundtrack App - Your Moments, Perfectly Scored</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎬 Life Soundtrack App</h1>
+            <p class="tagline">Every moment deserves the perfect score</p>
+        </header>
+
+        <main>
+            <div class="input-section">
+                <label for="situation">What's happening right now?</label>
+                <input
+                    type="text"
+                    id="situation"
+                    placeholder="e.g., just stepped in a puddle, got a promotion, walking into a meeting..."
+                    autocomplete="off"
+                >
+                <button id="playButton" class="play-btn">🎵 Play My Soundtrack</button>
+            </div>
+
+            <div id="resultSection" class="result-section hidden">
+                <div class="soundtrack-info">
+                    <h2 id="moodTitle"></h2>
+                    <p id="moodDescription"></p>
+                    <div class="music-player">
+                        <div class="album-art">
+                            <div class="vinyl-record">
+                                <div class="vinyl-center"></div>
+                            </div>
+                        </div>
+                        <div class="track-info">
+                            <h3 id="trackTitle"></h3>
+                            <p id="trackDescription"></p>
+                        </div>
+                        <audio id="audioPlayer" controls></audio>
+                    </div>
+                    <div class="scene-visualization">
+                        <canvas id="visualizer"></canvas>
+                    </div>
+                </div>
+                <button id="tryAgainButton" class="secondary-btn">Try Another Moment</button>
+            </div>
+
+            <div class="examples-section">
+                <h3>Try these moments:</h3>
+                <div class="examples-grid">
+                    <button class="example-btn" data-situation="just stepped in a puddle">💦 Stepped in puddle</button>
+                    <button class="example-btn" data-situation="got a promotion at work">🎉 Got promoted</button>
+                    <button class="example-btn" data-situation="walking into an important meeting">💼 Big meeting</button>
+                    <button class="example-btn" data-situation="accidentally sent a text to the wrong person">😱 Wrong text sent</button>
+                    <button class="example-btn" data-situation="finished a huge project">✅ Project complete</button>
+                    <button class="example-btn" data-situation="spilled coffee on my shirt">☕ Coffee spill</button>
+                    <button class="example-btn" data-situation="about to give a presentation">🎤 Presentation time</button>
+                    <button class="example-btn" data-situation="running late for something important">⏰ Running late</button>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Built with 🎵 to add drama and comedy to your everyday life</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
